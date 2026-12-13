@@ -42,3 +42,7 @@ _note regarding types:_
 - Electron provides its own type definitions, so you don't need @types/electron installed!
   source: https://www.npmjs.com/package/@types/electron
 - There were no types available for `electron-next` at the time of creating this example, so until they are available there is a file `electron-next.d.ts` in `electron-src` directory.
+
+## 文書変更時の CI
+
+ビルドやテストの入力に当たらない文書だけを変更したときは、CI でビルドとテストを省略する。文書、ADR、記録に必要な検査は実行する。コード、設定、ビルド・テストの入力を含む変更では、既存の検査を実行する。 [workflow](.github/workflows/build-app.yml)
